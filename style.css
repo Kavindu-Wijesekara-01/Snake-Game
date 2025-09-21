@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+    
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.board{
+    width: 120vw;
+    max-width: 1000px;
+    height: 500px;
+    background-color: rgb(38, 39, 50);
+    display: grid;
+    grid-template-columns: repeat(25,1fr);
+    grid-template-rows: repeat(15,1fr);
+    padding: 10px;
+    
+}
+.food{
+    background-color: rgb(205, 255, 5);
+    border-radius: 50%;
+}
+.snake-head{
+    background-color: brown;
+}
+#div0{
+    background-color: rgb(73, 128, 58);
+}
+.btn{
+    width: 200px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px
+}
+button{
+    font-size: 20px;
+    padding: 10px 15px;
+    color: white;
+    background-color: black;
+    border: none;
+    border-radius: 45px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.scorebar{
+    display: flex;
+    flex-direction: row ;
+    margin-top: 20px;
+}
+.scorebar .scoreN{
+    font-size: 25px;
+    font-weight: bold;
+}
+.scorebar #score{
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: 5px;
+    color: green;
+}
